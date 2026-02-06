@@ -1,0 +1,3 @@
+[build]
+  command = "echo \"window.process = { env: { API_KEY: '$API_KEY' } };\" > env.js"
+  publish = "."
